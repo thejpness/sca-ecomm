@@ -1,0 +1,22 @@
+# Go
+api/bin/
+api/build/
+api/.cache/
+*.exe
+*.out
+*.test
+
+# Node/Vite
+web/node_modules/
+web/dist/
+web/.vite/
+web/.cache/
+web/.nuxt/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker volumes
+dbdata/
